@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تفاصيل المنتج — NØVA Fashion Wear</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="navbar">
+    <div class="container flex-between">
+      <a href="index.html" class="nav-brand">
+        <span>NØ<span class="gold-text">VA</span></span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">الرئيسية</a>
+        <a href="shop.html" class="nav-link active">المتجر</a>
+        <a href="about.html" class="nav-link">من نحن</a>
+        <a href="contact.html" class="nav-link">اتصل بنا</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn-theme" type="button" title="تبديل مظهر الشاشة">
+          <i class="fas fa-sun store-theme-sun"></i>
+          <i class="fas fa-moon store-theme-moon" style="display: none;"></i>
+          <span class="store-theme-text">الوضع الفاتح</span>
+        </button>
+
+        <a href="cart.html" class="icon-btn" title="سلة التسوق">
+          <i class="fas fa-bag-shopping"></i>
+          <span class="badge-count" style="display: none;">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Product Details Section -->
+  <div class="container" style="padding-top: 48px; padding-bottom: 80px;">
+    <!-- Breadcrumb -->
+    <div style="margin-bottom: 24px; font-size: 0.85rem; color: var(--text-muted);">
+      <a href="index.html">الرئيسية</a> / <a href="shop.html">المتجر</a> / <span id="prodBreadcrumb" class="gold-text">تفاصيل المنتج</span>
+    </div>
+
+    <div class="grid grid-2 gap-4" style="align-items: start;">
+      <!-- Product Gallery (Left) -->
+      <div>
+        <div style="height: 520px; border-radius: var(--radius-md); overflow: hidden; border: 1px solid var(--border-color); background-color: var(--bg-card); margin-bottom: 16px;">
+          <img id="mainGalleryImg" src="images/obsidian-oxford-1.jpg" alt="Product" style="width: 100%; height: 100%; object-fit: cover;" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=800&auto=format&fit=crop&q=80';">
+        </div>
+        <div class="flex gap-2">
+          <img src="images/obsidian-oxford-1.jpg" alt="Thumb" style="width: 80px; height: 80px; border-radius: var(--radius-sm); border: 2px solid var(--gold-primary); object-fit: cover; cursor: pointer;" onclick="document.getElementById('mainGalleryImg').src=this.src;">
+          <img src="images/obsidian-oxford-2.jpg" alt="Thumb" style="width: 80px; height: 80px; border-radius: var(--radius-sm); border: 1px solid var(--border-color); object-fit: cover; cursor: pointer;" onclick="document.getElementById('mainGalleryImg').src=this.src;">
+        </div>
+      </div>
+
+      <!-- Product Buy Box (Right) -->
+      <div style="background-color: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-md); padding: 36px;">
+        <span id="prodCategory" style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1.5px; color: var(--gold-primary); font-weight: 700;">Men's Tops</span>
+        <h1 id="prodTitle" class="font-cinzel" style="font-size: 2.2rem; margin: 8px 0 16px 0;">Obsidian Slim-Fit Oxford Shirt</h1>
+        
+        <div class="flex gap-2" style="align-items: baseline; margin-bottom: 24px;">
+          <span id="prodPrice" class="gold-text" style="font-size: 2rem; font-weight: 700;">$69.99</span>
+          <span id="prodOldPrice" style="font-size: 1.1rem; color: var(--text-muted); text-decoration: line-through;">$89.99</span>
+          <span class="badge-tag badge-sale" style="position: static;">وفر 22%</span>
+        </div>
+
+        <p id="prodDesc" style="color: var(--text-secondary); line-height: 1.8; margin-bottom: 28px;">
+          صُمم هذا القميص من قطن الجيزة المصري 100% بنسيج أكسفورد ناعم ومتين. يمنحك قَصّة عصرية أنيقة تجمع بين الراحة والجاذبية في جميع الأوقات.
+        </p>
+
+        <!-- Size Selector -->
+        <div style="margin-bottom: 24px;">
+          <label style="display: block; font-size: 0.85rem; font-weight: 700; text-transform: uppercase; margin-bottom: 10px;">اختر المقاس:</label>
+          <div class="flex gap-2" id="detailSizeSelectors">
+            <button class="size-pill active" onclick="selectDetailSize(this)">S</button>
+            <button class="size-pill" onclick="selectDetailSize(this)">M</button>
+            <button class="size-pill" onclick="selectDetailSize(this)">L</button>
+            <button class="size-pill" onclick="selectDetailSize(this)">XL</button>
+          </div>
+        </div>
+
+        <!-- Quantity & Add to Cart -->
+        <div class="flex gap-3" style="align-items: center; margin-top: 32px;">
+          <div class="qty-control" style="height: 48px;">
+            <button class="qty-btn" style="width: 44px;" onclick="let q=document.getElementById('detailQty'); if(q.value>1) q.value--;">-</button>
+            <input type="number" id="detailQty" value="1" min="1" max="10" readonly style="width: 44px; text-align: center; background: transparent; border: none; font-weight: 700;">
+            <button class="qty-btn" style="width: 44px;" onclick="let q=document.getElementById('detailQty'); if(q.value<10) q.value++;">+</button>
+          </div>
+
+          <button class="btn btn-gold" style="flex-grow: 1; height: 48px;" onclick="handleAddFromDetail()">
+            <i class="fas fa-bag-shopping"></i> إضافة إلى السلة
+          </button>
+        </div>
+
+        <!-- Trust Badges -->
+        <div class="flex gap-3" style="margin-top: 36px; padding-top: 24px; border-top: 1px solid var(--border-color); font-size: 0.85rem; color: var(--text-muted);">
+          <div><i class="fas fa-truck gold-text"></i> شحن سريع خلال 48 ساعة</div>
+          <div><i class="fas fa-shield-alt gold-text"></i> ضمان استرجاع 14 يوم</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <p>&copy; 2026 جميع الحقوق محفوظة لـ <strong>NØVA Fashion Wear</strong>.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    let selectedSize = 'S';
+    function selectDetailSize(btn) {
+      document.querySelectorAll('#detailSizeSelectors .size-pill').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      selectedSize = btn.textContent;
+    }
+
+    function handleAddFromDetail() {
+      const qty = parseInt(document.getElementById('detailQty').value) || 1;
+      const urlParams = new URLSearchParams(window.location.search);
+      const prodId = parseInt(urlParams.get('id')) || 1;
+      CartSystem.addItem(prodId, selectedSize, qty);
+    }
+
+    // Dynamic populate if URL has ?id=
+    document.addEventListener('DOMContentLoaded', () => {
+      const urlParams = new URLSearchParams(window.location.search);
+      const prodId = parseInt(urlParams.get('id')) || 1;
+      const prod = PRODUCTS.find(p => p.id === prodId);
+      if (prod) {
+        document.getElementById('prodBreadcrumb').textContent = prod.name;
+        document.getElementById('prodTitle').textContent = prod.name;
+        document.getElementById('prodCategory').textContent = prod.category;
+        document.getElementById('prodPrice').textContent = `$${prod.price.toFixed(2)}`;
+        if (prod.originalPrice) {
+          document.getElementById('prodOldPrice').textContent = `$${prod.originalPrice.toFixed(2)}`;
+          document.getElementById('prodOldPrice').style.display = 'inline';
+        } else {
+          document.getElementById('prodOldPrice').style.display = 'none';
+        }
+        document.getElementById('prodDesc').textContent = prod.description;
+        document.getElementById('mainGalleryImg').src = prod.image;
+        document.getElementById('mainGalleryImg').onerror = () => document.getElementById('mainGalleryImg').src = prod.fallbackImage;
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>المتجر وتشكيلة المنتجات — NØVA Fashion Wear</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="navbar">
+    <div class="container flex-between">
+      <a href="index.html" class="nav-brand">
+        <span>NØ<span class="gold-text">VA</span></span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">الرئيسية</a>
+        <a href="shop.html" class="nav-link active">المتجر</a>
+        <a href="shop.html?category=mens-tops" class="nav-link">رجالي</a>
+        <a href="shop.html?category=womens-tops" class="nav-link">حريمي</a>
+        <a href="about.html" class="nav-link">من نحن</a>
+        <a href="contact.html" class="nav-link">اتصل بنا</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn-theme" type="button" title="تبديل مظهر الشاشة">
+          <i class="fas fa-sun store-theme-sun"></i>
+          <i class="fas fa-moon store-theme-moon" style="display: none;"></i>
+          <span class="store-theme-text">الوضع الفاتح</span>
+        </button>
+
+        <a href="cart.html" class="icon-btn" title="سلة التسوق">
+          <i class="fas fa-bag-shopping"></i>
+          <span class="badge-count" style="display: none;">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Shop Breadcrumb & Header -->
+  <div style="background-color: var(--bg-secondary); border-bottom: 1px solid var(--border-color); padding: 32px 0;">
+    <div class="container flex-between">
+      <div>
+        <span style="font-size: 0.85rem; color: var(--text-muted);"><a href="index.html">الرئيسية</a> / المتجر</span>
+        <h1 class="font-cinzel" style="font-size: 2rem; margin-top: 4px;">
+          جميع التشكيلات <span id="shopProductCount" style="font-size: 1rem; color: var(--text-muted); font-weight: normal;">(8 منتجات)</span>
+        </h1>
+      </div>
+
+      <!-- Sort Controls -->
+      <div class="flex gap-2" style="align-items: center;">
+        <label for="shopSortSelect" style="font-size: 0.85rem; color: var(--text-muted);">ترتيب حسب:</label>
+        <select id="shopSortSelect" style="padding: 8px 16px; background-color: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-sm); outline: none;">
+          <option value="newest">أحدث المنتجات</option>
+          <option value="price-asc">السعر: من الأقل للأعلى</option>
+          <option value="price-desc">السعر: من الأعلى للأقل</option>
+          <option value="name">الاسم أبجدياً</option>
+        </select>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shop Layout (Sidebar Filters & Product Grid) -->
+  <div class="container">
+    <div class="shop-layout">
+      <!-- Filter Sidebar -->
+      <aside class="filter-sidebar">
+        <!-- Search Keyword -->
+        <div class="filter-group">
+          <h4 class="filter-title"><i class="fas fa-search gold-text"></i> بحث بالاسم</h4>
+          <input type="text" id="shopSearchInput" placeholder="اكتب اسم المنتج..." style="width: 100%; padding: 8px 12px; background-color: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: var(--radius-sm); outline: none;">
+        </div>
+
+        <!-- Categories List -->
+        <div class="filter-group">
+          <h4 class="filter-title"><i class="fas fa-layer-group gold-text"></i> التصنيفات</h4>
+          <ul class="filter-list">
+            <li><a href="#" class="filter-link active" data-category="all">جميع التصنيفات <span>(8)</span></a></li>
+            <li><a href="#" class="filter-link" data-category="mens-tops">توبات وقمصان رجالي <span>(2)</span></a></li>
+            <li><a href="#" class="filter-link" data-category="mens-bottoms">بناطيل رجالي <span>(1)</span></a></li>
+            <li><a href="#" class="filter-link" data-category="womens-tops">توبات حريمي <span>(1)</span></a></li>
+            <li><a href="#" class="filter-link" data-category="womens-bottoms">بناطيل حريمي <span>(1)</span></a></li>
+            <li><a href="#" class="filter-link" data-category="outerwear">معاطف وبليزرات <span>(2)</span></a></li>
+            <li><a href="#" class="filter-link" data-category="accessories">إكسسوارات <span>(1)</span></a></li>
+          </ul>
+        </div>
+
+        <!-- Size Filter -->
+        <div class="filter-group">
+          <h4 class="filter-title"><i class="fas fa-ruler-combined gold-text"></i> المقاس</h4>
+          <div class="size-pill-grid">
+            <button class="size-pill" data-size="XS">XS</button>
+            <button class="size-pill" data-size="S">S</button>
+            <button class="size-pill" data-size="M">M</button>
+            <button class="size-pill" data-size="L">L</button>
+            <button class="size-pill" data-size="XL">XL</button>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Products Grid -->
+      <main>
+        <div id="shopProductsGrid" class="grid grid-3 gap-3">
+          <!-- Dynamically populated by main.js -->
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer" style="margin-top: 80px;">
+    <div class="container">
+      <div class="footer-bottom">
+        <p>&copy; 2026 جميع الحقوق محفوظة لـ <strong>NØVA Fashion Wear</strong>.</p>
+        <div class="payment-badges">
+          <span class="payment-badge"><i class="fab fa-cc-visa" style="color: #1a1f71;"></i> VISA</span>
+          <span class="payment-badge"><i class="fab fa-cc-mastercard" style="color: #eb001b;"></i> MasterCard</span>
+          <span class="payment-badge"><i class="fab fa-cc-apple-pay"></i> Apple Pay</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

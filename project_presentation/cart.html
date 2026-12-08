@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>حقيبة التسوق — NØVA Fashion Wear</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="navbar">
+    <div class="container flex-between">
+      <a href="index.html" class="nav-brand">
+        <span>NØ<span class="gold-text">VA</span></span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">الرئيسية</a>
+        <a href="shop.html" class="nav-link">المتجر</a>
+        <a href="about.html" class="nav-link">من نحن</a>
+        <a href="contact.html" class="nav-link">اتصل بنا</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn-theme" type="button" title="تبديل مظهر الشاشة">
+          <i class="fas fa-sun store-theme-sun"></i>
+          <i class="fas fa-moon store-theme-moon" style="display: none;"></i>
+          <span class="store-theme-text">الوضع الفاتح</span>
+        </button>
+
+        <a href="cart.html" class="icon-btn" title="سلة التسوق">
+          <i class="fas fa-bag-shopping"></i>
+          <span class="badge-count" style="display: none;">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Cart Container -->
+  <div class="container" style="padding-top: 48px; padding-bottom: 80px;">
+    <h1 class="font-cinzel" style="font-size: 2.2rem; margin-bottom: 8px;">حقيبة التسوق</h1>
+    <p style="color: var(--text-muted); margin-bottom: 32px;">راجع المنتجات المختارة واستكمل عملية الشراء بسهولة وأمان.</p>
+
+    <!-- Empty State -->
+    <div id="cartEmptyState" style="display: none; text-align: center; padding: 80px 20px; background-color: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-md);">
+      <i class="fas fa-shopping-bag fa-4x gold-text" style="margin-bottom: 20px;"></i>
+      <h2 class="font-cinzel" style="font-size: 1.8rem; margin-bottom: 12px;">حقيبتك فارغة حالياً</h2>
+      <p style="color: var(--text-muted); margin-bottom: 24px;">لم تقم بإضافة أي قطع بعد. استكشف مجموعتنا الفاخرة واختر ما يناسب ذوقك.</p>
+      <a href="shop.html" class="btn btn-gold"><i class="fas fa-arrow-right"></i> تصفح المنتجات الآن</a>
+    </div>
+
+    <!-- Active Cart Layout -->
+    <div id="cartContentWrap" class="cart-layout">
+      <!-- Items Table -->
+      <div class="cart-table-wrap">
+        <table class="cart-table">
+          <thead>
+            <tr>
+              <th>المنتج</th>
+              <th>السعر</th>
+              <th>الكمية</th>
+              <th>الإجمالي</th>
+              <th>حذف</th>
+            </tr>
+          </thead>
+          <tbody id="cartTableBody">
+            <!-- Rendered by main.js -->
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Order Summary Box -->
+      <div class="cart-summary">
+        <h3 class="font-cinzel" style="font-size: 1.3rem; margin-bottom: 20px;">ملخص الطلب</h3>
+
+        <div class="summary-row">
+          <span>المجموع الفرعي</span>
+          <span id="cartSubtotal">$0.00</span>
+        </div>
+        <div class="summary-row">
+          <span>رسوم الشحن</span>
+          <span id="cartShipping">$9.99</span>
+        </div>
+        <div class="summary-row">
+          <span>ضريبة القيمة المضافة (8%)</span>
+          <span id="cartTax">$0.00</span>
+        </div>
+
+        <div class="summary-row summary-total">
+          <span>المجموع الإجمالي</span>
+          <span id="cartGrandTotal" class="gold-text">$0.00</span>
+        </div>
+
+        <button class="btn btn-gold" style="width: 100%; margin-top: 24px; padding: 14px;" onclick="showToast('تم تأكيد الطلب بنجاح! شكراً لاختيارك NØVA.')">
+          إتمام عملية الشراء <i class="fas fa-lock ms-2"></i>
+        </button>
+
+        <a href="shop.html" class="btn btn-outline" style="width: 100%; margin-top: 12px; font-size: 0.85rem;">
+          متابعة التسوق &larr;
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <p>&copy; 2026 جميع الحقوق محفوظة لـ <strong>NØVA Fashion Wear</strong>.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NØVA Fashion Wear — متجر الأزياء الفاخرة</title>
+  
+  <!-- Google Fonts: Cinzel & Montserrat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============================================================
+       1. HEADER / NAVBAR
+       ============================================================ -->
+  <header class="navbar">
+    <div class="container flex-between">
+      <!-- Logo -->
+      <a href="index.html" class="nav-brand">
+        <span>NØ<span class="gold-text">VA</span></span>
+      </a>
+
+      <!-- Navigation Links -->
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link active">الرئيسية</a>
+        <a href="shop.html" class="nav-link">المتجر</a>
+        <a href="shop.html?category=mens-tops" class="nav-link">رجالي</a>
+        <a href="shop.html?category=womens-tops" class="nav-link">حريمي</a>
+        <a href="about.html" class="nav-link">من نحن</a>
+        <a href="contact.html" class="nav-link">اتصل بنا</a>
+      </nav>
+
+      <!-- Nav Actions (Theme Toggle & Cart) -->
+      <div class="nav-actions">
+        <!-- Theme Toggle Button -->
+        <button class="btn-theme" type="button" title="تبديل مظهر الشاشة">
+          <i class="fas fa-sun store-theme-sun"></i>
+          <i class="fas fa-moon store-theme-moon" style="display: none;"></i>
+          <span class="store-theme-text">الوضع الفاتح</span>
+        </button>
+
+        <!-- Cart Icon -->
+        <a href="cart.html" class="icon-btn" title="سلة التسوق">
+          <i class="fas fa-bag-shopping"></i>
+          <span class="badge-count" style="display: none;">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       2. HERO SECTION
+       ============================================================ -->
+  <section class="hero-section">
+    <div class="container">
+      <div class="hero-content">
+        <span class="hero-tag">مجموعة شتاء 2026 الحصرية</span>
+        <h1 class="hero-title">WEAR THE <br><span class="gold-text">DIFFERENCE</span></h1>
+        <p class="hero-subtitle">
+          أزياء راقية صُممت لتمنحك حضوراً استثنائياً. خامات من أجود أنواع القطن والصوف الطبيعي بتفاصيل تحاكي الإتقان الأوروبي.
+        </p>
+        <div class="flex gap-2">
+          <a href="shop.html" class="btn btn-gold">
+            <i class="fas fa-sparkles"></i> تصفح التشكيلة
+          </a>
+          <a href="about.html" class="btn btn-outline">
+            قصة البراند
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <h4>+15K</h4>
+            <p>عميل مميز</p>
+          </div>
+          <div class="stat-item">
+            <h4>100%</h4>
+            <p>خامات أصلية فاخرة</p>
+          </div>
+          <div class="stat-item">
+            <h4>24/7</h4>
+            <p>دعم فني وضمان استرجاع</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       3. CATEGORIES SECTION
+       ============================================================ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">تصنيفات مختارة</span>
+        <h2 class="section-title">تسوق حسب القسم</h2>
+      </div>
+
+      <div class="grid grid-4 gap-3">
+        <!-- Category 1 -->
+        <a href="shop.html" class="category-card">
+          <img src="images/obsidian-oxford-1.jpg" alt="Men's Collection" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=800&auto=format&fit=crop&q=80';">
+          <div class="category-overlay">
+            <h3 class="category-title">القمصان والتوبات</h3>
+            <span style="color: var(--gold-primary); font-size: 0.85rem;">استكشف المزيد &larr;</span>
+          </div>
+        </a>
+
+        <!-- Category 2 -->
+        <a href="shop.html" class="category-card">
+          <img src="images/noir-chino-1.jpg" alt="Pants Collection" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=800&auto=format&fit=crop&q=80';">
+          <div class="category-overlay">
+            <h3 class="category-title">البناطيل والشينو</h3>
+            <span style="color: var(--gold-primary); font-size: 0.85rem;">استكشف المزيد &larr;</span>
+          </div>
+        </a>
+
+        <!-- Category 3 -->
+        <a href="shop.html" class="category-card">
+          <img src="images/wool-blazer-1.jpg" alt="Blazers" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800&auto=format&fit=crop&q=80';">
+          <div class="category-overlay">
+            <h3 class="category-title">البليزرات والمعاطف</h3>
+            <span style="color: var(--gold-primary); font-size: 0.85rem;">استكشف المزيد &larr;</span>
+          </div>
+        </a>
+
+        <!-- Category 4 -->
+        <a href="shop.html" class="category-card">
+          <img src="images/woven-belt-1.jpg" alt="Accessories" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=800&auto=format&fit=crop&q=80';">
+          <div class="category-overlay">
+            <h3 class="category-title">الإكسسوارات الفاخرة</h3>
+            <span style="color: var(--gold-primary); font-size: 0.85rem;">استكشف المزيد &larr;</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       4. FEATURED PRODUCTS SECTION
+       ============================================================ -->
+  <section class="section" style="background-color: var(--bg-secondary); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+    <div class="container">
+      <div class="flex-between" style="margin-bottom: 36px;">
+        <div>
+          <span class="section-subtitle">الأكثر طلباً</span>
+          <h2 class="section-title">قطع الموسم المميزة</h2>
+        </div>
+        <a href="shop.html" class="btn btn-outline btn-sm">عرض كل المنتجات &larr;</a>
+      </div>
+
+      <div class="grid grid-4 gap-3">
+        <!-- Product 1 -->
+        <div class="product-card">
+          <div class="product-image-wrap">
+            <span class="badge-tag badge-sale">خصم خاص</span>
+            <button class="wishlist-btn" onclick="showToast('تمت الإضافة للمفضلة!')"><i class="far fa-heart"></i></button>
+            <a href="product.html?id=1">
+              <img src="images/obsidian-oxford-1.jpg" alt="Obsidian Shirt" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=800&auto=format&fit=crop&q=80';">
+            </a>
+          </div>
+          <div class="product-info">
+            <span class="product-category">Men's Tops</span>
+            <h3 class="product-name"><a href="product.html?id=1">Obsidian Slim-Fit Oxford Shirt</a></h3>
+            <div class="product-footer">
+              <div class="price-box">
+                <span class="current-price">$69.99</span>
+                <span class="old-price">$89.99</span>
+              </div>
+              <button class="btn-card-action" onclick="CartSystem.addItem(1, 'M', 1)">أضف للسلة</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card">
+          <div class="product-image-wrap">
+            <span class="badge-tag badge-sale">خصم خاص</span>
+            <button class="wishlist-btn" onclick="showToast('تمت الإضافة للمفضلة!')"><i class="far fa-heart"></i></button>
+            <a href="product.html?id=6">
+              <img src="images/wool-blazer-1.jpg" alt="Wool Blazer" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800&auto=format&fit=crop&q=80';">
+            </a>
+          </div>
+          <div class="product-info">
+            <span class="product-category">Outerwear</span>
+            <h3 class="product-name"><a href="product.html?id=6">Structured Wool Blazer</a></h3>
+            <div class="product-footer">
+              <div class="price-box">
+                <span class="current-price">$199.99</span>
+                <span class="old-price">$249.99</span>
+              </div>
+              <button class="btn-card-action" onclick="CartSystem.addItem(6, 'L', 1)">أضف للسلة</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card">
+          <div class="product-image-wrap">
+            <button class="wishlist-btn" onclick="showToast('تمت الإضافة للمفضلة!')"><i class="far fa-heart"></i></button>
+            <a href="product.html?id=3">
+              <img src="images/noir-chino-1.jpg" alt="Noir Chino" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=800&auto=format&fit=crop&q=80';">
+            </a>
+          </div>
+          <div class="product-info">
+            <span class="product-category">Men's Bottoms</span>
+            <h3 class="product-name"><a href="product.html?id=3">Noir Tapered Chino Trousers</a></h3>
+            <div class="product-footer">
+              <div class="price-box">
+                <span class="current-price">$79.99</span>
+              </div>
+              <button class="btn-card-action" onclick="CartSystem.addItem(3, '32', 1)">أضف للسلة</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="product-card">
+          <div class="product-image-wrap">
+            <button class="wishlist-btn" onclick="showToast('تمت الإضافة للمفضلة!')"><i class="far fa-heart"></i></button>
+            <a href="product.html?id=7">
+              <img src="images/sherpa-jacket-1.jpg" alt="Sherpa Jacket" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1544441893-675973e31985?w=800&auto=format&fit=crop&q=80';">
+            </a>
+          </div>
+          <div class="product-info">
+            <span class="product-category">Outerwear</span>
+            <h3 class="product-name"><a href="product.html?id=7">Oversized Sherpa Jacket</a></h3>
+            <div class="product-footer">
+              <div class="price-box">
+                <span class="current-price">$129.99</span>
+              </div>
+              <button class="btn-card-action" onclick="CartSystem.addItem(7, 'M', 1)">أضف للسلة</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       5. FOOTER
+       ============================================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand Info -->
+        <div>
+          <div class="nav-brand" style="margin-bottom: 16px;">
+            <span>NØ<span class="gold-text">VA</span></span>
+          </div>
+          <p style="color: #cbd5e1; font-size: 0.9rem; line-height: 1.8; margin-bottom: 20px;">
+            العلامة الرائدة للأزياء العصرية الفاخرة. نقدم تصاميم تجمع بين البساطة والأناقة لتجسد تفرّدك في كل مناسبة.
+          </p>
+          <div class="flex gap-2">
+            <a href="#" class="icon-btn" style="border-radius: 8px;"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="icon-btn" style="border-radius: 8px;"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="icon-btn" style="border-radius: 8px;"><i class="fab fa-x-twitter"></i></a>
+            <a href="#" class="icon-btn" style="border-radius: 8px;"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="footer-title">روابط سريعة</h4>
+          <ul class="footer-links">
+            <li><a href="shop.html">جميع المنتجات</a></li>
+            <li><a href="shop.html?category=mens-tops">أزياء الرجال</a></li>
+            <li><a href="shop.html?category=womens-tops">أزياء السيدات</a></li>
+            <li><a href="shop.html?category=outerwear">المعاطف والسترات</a></li>
+            <li><a href="cart.html">حقيبة التسوق</a></li>
+          </ul>
+        </div>
+
+        <!-- Customer Care -->
+        <div>
+          <h4 class="footer-title">خدمة العملاء</h4>
+          <ul class="footer-links">
+            <li><a href="about.html">عن NØVA</a></li>
+            <li><a href="contact.html">اتصل بنا</a></li>
+            <li><a href="#">سياسة الشحن والتوصيل</a></li>
+            <li><a href="#">سياسة الاستبدال والاسترجاع</a></li>
+            <li><a href="#">الأسئلة الشائعة</a></li>
+          </ul>
+        </div>
+
+        <!-- Newsletter -->
+        <div>
+          <h4 class="footer-title">النشرة الإخبارية</h4>
+          <p style="color: #cbd5e1; font-size: 0.85rem; margin-bottom: 12px;">
+            احصل على خصم 15% على أول طلب لك عند اشتراكك في قائمتنا البريدية.
+          </p>
+          <form id="newsletterForm" class="newsletter-form">
+            <input type="email" class="newsletter-input" placeholder="أدخل بريدك الإلكتروني..." required>
+            <button type="submit" class="btn btn-gold btn-sm">اشتراك</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="footer-bottom">
+        <p>&copy; 2026 جميع الحقوق محفوظة لـ <strong>NØVA Fashion Wear</strong>.</p>
+        <div class="payment-badges">
+          <span class="payment-badge"><i class="fab fa-cc-visa" style="color: #1a1f71;"></i> VISA</span>
+          <span class="payment-badge"><i class="fab fa-cc-mastercard" style="color: #eb001b;"></i> MasterCard</span>
+          <span class="payment-badge"><i class="fab fa-cc-amex" style="color: #006fcf;"></i> AMEX</span>
+          <span class="payment-badge"><i class="fab fa-cc-paypal" style="color: #003087;"></i> PayPal</span>
+          <span class="payment-badge"><i class="fab fa-cc-apple-pay"></i> Apple Pay</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Core JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>
